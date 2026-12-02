@@ -24,4 +24,10 @@ Agent 会分别回报资源状态、实际读回的结果和仍待验证的环�
 
 使用时需要目标环境的授权与本机配置。SCO MCP 是可选入口。Skills 的发现与安装方式见 [官方 Skills 文档](https://learn.chatgpt.com/docs/build-skills)。
 
-[Skill 入口](walnut-compute/SKILL.md) · [CCI 和 ACP](walnut-compute/references/compute.md) · [AFS 和 AOSS](walnut-compute/references/storage.md) · [SCO MCP](walnut-compute/references/mcp.md)
+## 参考文档
+
+| 主题 | 仓库指南 | 对应资料 |
+| --- | --- | --- |
+| CCI 与 ACP | [算力操作](walnut-compute/references/compute.md)覆盖 CCI 登录与恢复、ACP 提交、Worker 状态和产物验收。 | [CCI CLI](https://www.sensecore.cn/help/docs/CLI/SCO_Refrence/CCI/instances/list) · [ACP 提交](https://www.sensecore.cn/help/docs/CLI/SCO_Refrence/ACP/instances/create) · [ACP 日志](https://www.sensecore.cn/help/docs/CLI/SCO_Refrence/ACP/instances/stream-logs) |
+| AFS 与 AOSS | [存储与归档](walnut-compute/references/storage.md)覆盖挂载、目录配额、归档、接收方读回和 SHA-256 核验。 | [AFS CLI](https://www.sensecore.cn/help/docs/CLI/SCO_Refrence/AFS/overview) · [SCO ADS 同步](https://www.sensecore.cn/help/docs/CLI/SCO_Refrence/ADS/instances/sync) · [AOSS 文档](https://www.sensecore.cn/help/docs/cloud-foundation/storage/aoss) |
+| SCO MCP | [接入与兼容性](walnut-compute/references/mcp.md)覆盖只读会话、与 CLI 的对照验收、参数差异和回退。 | [sco-mcp 上游仓库](https://github.com/A1pine/sco-mcp) |
