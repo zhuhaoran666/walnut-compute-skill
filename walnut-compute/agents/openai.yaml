@@ -1,0 +1,4 @@
+interface:
+  display_name: "walnut算力skill"
+  short_description: "通过 SCO 管理算力、验收训练任务并校验存储归档"
+  default_prompt: "用 $walnut-compute 帮我核对目标算力资源与验收步骤。"
