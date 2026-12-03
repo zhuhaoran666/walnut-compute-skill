@@ -18,6 +18,7 @@ description: Operate authorized SenseCore compute and storage from an agent usin
 | 任务 | 阅读 |
 | --- | --- |
 | CCI SSH 恢复、CPU/GPU 调试、ACP 提交、Worker 和训练产物验收 | [CCI 与 ACP](references/compute.md) |
+| Mac 直连 CCI 遇到网络故障，配置或使用已有 Ubuntu 跳板 | [SSH 跳板回退](references/ssh-jump.md) |
 | AFS 挂载、目录权限与容量、ADS 迁移、AOSS 接收账号读回 | [AFS 与 AOSS](references/storage.md) |
 | 已安装 SCO MCP、工具兼容性检查或调用异常 | [SCO MCP](references/mcp.md) |
 

@@ -5,7 +5,7 @@
 ## 这个 Skill 能做什么
 
 - **检查算力资源。** 核对当前账号、区域和工作空间，查询 CCI、ACP 和计算规格，分别检查个人额度、当前占用和可分配容量。
-- **恢复 CCI 连接。** 排查 SSH 超时、公钥认证和主机指纹问题。在授权范围内启动已暂停的目标，逐步验证容器就绪、SSH 登录和 AFS 文件读回。
+- **恢复 CCI 连接。** 排查 SSH 超时、公钥认证和主机指纹问题。在授权范围内启动已暂停的目标，逐步验证容器就绪、SSH 登录和 AFS 文件读回。Mac 直连网络失败时，可按条件切换到已授权的 Ubuntu 跳板。
 - **提交和验收 ACP 任务。** 核对镜像、规格、挂载和运行预算，提交后跟踪各个 Worker，读取日志、指标和检查点，并复查临时资源是否释放。
 - **归档和验证文件。** 核对 AFS 挂载路径和目录配额。通过 SCO ADS 或 S3 兼容客户端归档到 AOSS，并用接收账号实际列出对象、下载样本和核对 SHA-256。
 - **选用合适的 SCO MCP 工具。** 用同一已知资源对照 MCP 和官方 CLI，确认当前版本能执行哪些操作。遇到参数差异、输出裁切或接口缺口时，使用已验证的命令行入口。
@@ -29,5 +29,13 @@ Agent 会分别回报资源状态、实际读回的结果和仍待验证的环�
 | 主题 | 仓库指南 | 对应资料 |
 | --- | --- | --- |
 | CCI 与 ACP | [算力操作](walnut-compute/references/compute.md)覆盖 CCI 登录与恢复、ACP 提交、Worker 状态和产物验收。 | [CCI CLI](https://www.sensecore.cn/help/docs/CLI/SCO_Refrence/CCI/instances/list) · [ACP 提交](https://www.sensecore.cn/help/docs/CLI/SCO_Refrence/ACP/instances/create) · [ACP 日志](https://www.sensecore.cn/help/docs/CLI/SCO_Refrence/ACP/instances/stream-logs) |
+| SSH 跳板 | [跳板配置与回退](walnut-compute/references/ssh-jump.md)覆盖 Mac 直连失败判定、Ubuntu 跳板配置和两段登录验收。 | [OpenSSH ProxyJump](https://man.openbsd.org/ssh_config#ProxyJump) |
 | AFS 与 AOSS | [存储与归档](walnut-compute/references/storage.md)覆盖挂载、目录配额、归档、接收方读回和 SHA-256 核验。 | [AFS CLI](https://www.sensecore.cn/help/docs/CLI/SCO_Refrence/AFS/overview) · [SCO ADS 同步](https://www.sensecore.cn/help/docs/CLI/SCO_Refrence/ADS/instances/sync) · [AOSS 文档](https://www.sensecore.cn/help/docs/cloud-foundation/storage/aoss) |
 | SCO MCP | [接入与兼容性](walnut-compute/references/mcp.md)覆盖只读会话、与 CLI 的对照验收、参数差异和回退。 | [sco-mcp 上游仓库](https://github.com/A1pine/sco-mcp) |
+
+## 更新日志
+
+### 2026-12-03
+
+- 新增 Mac 访问 CCI 的跳板回退。直连遇到网络故障时，先核对 CCI 就绪状态和端口映射，再通过私有网络上的 Ubuntu 使用 OpenSSH `ProxyJump`。
+- 补充可复用的 SSH 配置、可信主机密钥校验和两段登录验收步骤。 [跳板配置与回退](walnut-compute/references/ssh-jump.md)
