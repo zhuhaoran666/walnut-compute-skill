@@ -20,6 +20,9 @@ description: Operate authorized SenseCore compute and storage from an agent usin
 | CCI SSH 恢复、CPU/GPU 调试、ACP 提交、Worker 和训练产物验收 | [CCI 与 ACP](references/compute.md) |
 | Mac 直连 CCI 遇到网络故障，配置或使用已有 Ubuntu 跳板 | [SSH 跳板回退](references/ssh-jump.md) |
 | AFS 挂载、目录权限与容量、ADS 迁移、AOSS 接收账号读回 | [AFS 与 AOSS](references/storage.md) |
+| 长任务的发布包预检、失败接续、原始结果验收 | [ACP 长任务与接续](references/acp-long-runs.md) |
+| 推理与仿真评测的 GPU 利用率、并发与吞吐 | [性能诊断](references/performance.md) |
+| SCO 本机认证、配置和参数差异 | [SCO CLI](references/sco-cli.md) |
 | 已安装 SCO MCP、工具兼容性检查或调用异常 | [SCO MCP](references/mcp.md) |
 
 先在 CCI 验证环境、路径和最小运行，再由 ACP 执行正式训练或批量任务。仅搬运数据或读取产物时优先检查是否有足够的零 GPU 资源。实际可分配容量、用户配额、当前占用分别核对。

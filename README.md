@@ -31,9 +31,16 @@ Agent 会分别回报资源状态、实际读回的结果和仍待验证的环�
 | CCI 与 ACP | [算力操作](walnut-compute/references/compute.md)覆盖 CCI 登录与恢复、ACP 提交、Worker 状态和产物验收。 | [CCI CLI](https://www.sensecore.cn/help/docs/CLI/SCO_Refrence/CCI/instances/list) · [ACP 提交](https://www.sensecore.cn/help/docs/CLI/SCO_Refrence/ACP/instances/create) · [ACP 日志](https://www.sensecore.cn/help/docs/CLI/SCO_Refrence/ACP/instances/stream-logs) |
 | SSH 跳板 | [跳板配置与回退](walnut-compute/references/ssh-jump.md)覆盖 Mac 直连失败判定、Ubuntu 跳板配置和两段登录验收。 | [OpenSSH ProxyJump](https://man.openbsd.org/ssh_config#ProxyJump) |
 | AFS 与 AOSS | [存储与归档](walnut-compute/references/storage.md)覆盖挂载、目录配额、归档、接收方读回和 SHA-256 核验。 | [AFS CLI](https://www.sensecore.cn/help/docs/CLI/SCO_Refrence/AFS/overview) · [SCO ADS 同步](https://www.sensecore.cn/help/docs/CLI/SCO_Refrence/ADS/instances/sync) · [AOSS 文档](https://www.sensecore.cn/help/docs/cloud-foundation/storage/aoss) |
+| ACP 长任务 | [发布与接续](walnut-compute/references/acp-long-runs.md)覆盖冻结输入、恢复缺失范围、预算和原始结果验收。 | |
+| 性能诊断 | [吞吐与并发](walnut-compute/references/performance.md)覆盖可比的 GPU、CPU、I/O 采样和有界对照。 | |
+| SCO CLI | [配置与排障](walnut-compute/references/sco-cli.md)覆盖本机认证、Region 和参数差异。 | |
 | SCO MCP | [接入与兼容性](walnut-compute/references/mcp.md)覆盖只读会话、与 CLI 的对照验收、参数差异和回退。 | [sco-mcp 上游仓库](https://github.com/A1pine/sco-mcp) |
 
 ## 更新日志
+
+### 2026-12-08
+
+- 补充 ACP 长任务发布与接续、并发与吞吐诊断、SCO 配置排障及 AFS 到 AOSS 的中断恢复。
 
 ### 2026-12-03
 
